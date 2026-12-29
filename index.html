@@ -3,729 +3,663 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mohamed Nasr | BIM Coordinator & Revit API Developer</title>
-<meta name="description" content="Portfolio of Mohamed Nasr: BIM coordination, LOD 400 structural modeling, shop drawings, and 20+ custom Revit add-ins built with C# and WPF.">
+<title>Mohamed Nasr | BIM Coordinator and Revit API Developer</title>
+<meta name="description" content="BIM Coordinator in Cairo with 4+ years on projects in Egypt and Saudi Arabia. ARC, STR and MEP coordination on ACC, Navisworks and Aconex, and 20+ Revit add-ins in C#.">
+<link rel="canonical" href="https://monasr26.github.io/portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://monasr26.github.io/portfolio/">
+<meta property="og:title" content="Mohamed Nasr, BIM Coordinator and Revit API Developer">
+<meta property="og:description" content="Model coordination across architecture, structure and MEP, and the Revit tools I build to support it.">
+<meta property="og:image" content="https://monasr26.github.io/portfolio/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mohamed Nasr, BIM Coordinator and Revit API Developer, with a structural model of the MBS Stadium car park">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f8faf9">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d6b5e'/%3E%3Cpath d='M8 23V10l8 9 8-9v13' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Mohamed Nasr","jobTitle":"BIM Coordinator","url":"https://monasr26.github.io/portfolio/","image":"https://monasr26.github.io/portfolio/images/profile/photo.jpg","sameAs":["https://www.linkedin.com/in/mohamednasr14/"],"worksFor":{"@type":"Organization","name":"SIAC Construction"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Ain Shams University"},"address":{"@type":"PostalAddress","addressLocality":"Cairo","addressCountry":"EG"},"knowsAbout":["BIM coordination","Clash detection","Autodesk Construction Cloud","Navisworks","Revit API","C#"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap">
+<script>try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
 <style>
 :root {
-  --bg: #0b1017;
-  --bg-2: #101823;
-  --card: #141d2a;
-  --line: #233044;
-  --text: #e6edf5;
-  --muted: #93a3b8;
-  --accent: #4c9dff;
-  --accent-2: #19c3a6;
-  --accent-ink: #06121f;
-  --grid: rgba(76, 157, 255, .07);
-  --shadow: 0 18px 50px rgba(0, 0, 0, .45);
+  --bg: #f8faf9; --surface: #ffffff; --band: #eef2f0;
+  --text: #17211e; --soft: #4c5a56; --muted: #5f6d68;
+  --line: rgba(23, 33, 30, .14); --rule: #17211e;
+  --accent: #0d6b5e; --on-accent: #ffffff;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  color-scheme: light;
 }
-:root[data-theme="light"] {
-  --bg: #f5f7fa;
-  --bg-2: #ffffff;
-  --card: #ffffff;
-  --line: #d9e0ea;
-  --text: #121a26;
-  --muted: #566579;
-  --accent: #1560d4;
-  --accent-2: #0b8f79;
-  --accent-ink: #ffffff;
-  --grid: rgba(21, 96, 212, .07);
-  --shadow: 0 14px 40px rgba(20, 40, 80, .14);
+:root[data-theme="dark"] {
+  --bg: #131716; --surface: #1a1f1e; --band: #181d1b;
+  --text: #e9efed; --soft: #b0bcb8; --muted: #8b9994;
+  --line: rgba(233, 239, 237, .14); --rule: #8b9994;
+  --accent: #62c4b1; --on-accent: #0d1b18;
+  color-scheme: dark;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 72px; }
-body {
-  margin: 0; background: var(--bg); color: var(--text);
-  font: 16px/1.65 "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
-}
-img { max-width: 100%; display: block; }
 [hidden] { display: none !important; }
-a { color: var(--accent); text-decoration: none; }
-a:hover { text-decoration: underline; }
-.wrap { width: min(1160px, 100% - 32px); margin-inline: auto; }
-.mono { font-family: "Cascadia Code", Consolas, "SF Mono", Menlo, monospace; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 Barlow, "Segoe UI", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--accent); text-underline-offset: 3px; }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; }
+h1, h2, h3 { font-weight: 600; text-wrap: balance; }
+h2 { font-size: clamp(28px, 3.6vw, 40px); line-height: 1.12; letter-spacing: -.01em; }
+h3 { font-size: 20px; line-height: 1.3; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.wrap { width: min(1200px, 100% - 40px); margin-inline: auto; }
+.lead { color: var(--soft); max-width: 64ch; margin-top: 12px; }
+section { padding: 96px 0; }
+.band { background: var(--band); }
 
-/* nav */
-nav {
-  position: sticky; top: 0; z-index: 20;
-  background: color-mix(in srgb, var(--bg) 86%, transparent);
-  backdrop-filter: blur(10px); border-bottom: 1px solid var(--line);
+/* navigation */
+.bar { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
+.bar .wrap { display: flex; align-items: center; gap: 24px; height: 64px; }
+.brand { font-weight: 600; font-size: 17px; color: var(--text); text-decoration: none; margin-right: auto; }
+.links { display: flex; gap: 24px; font-size: 15px; }
+.links a { color: var(--soft); text-decoration: none; transition: color .15s var(--ease); }
+.links a:hover { color: var(--text); }
+.ctl { height: 40px; padding: 0 12px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--text); font: 500 15px/1 Barlow, sans-serif; cursor: pointer; transition: border-color .15s var(--ease); }
+.ctl:hover { border-color: var(--muted); }
+#menu { display: none; }
+@media (max-width: 900px) {
+  #menu { display: block; }
+  .links { display: none; position: absolute; top: 64px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--bg); border-bottom: 1px solid var(--line); padding: 8px 20px 16px; }
+  .links.open { display: flex; }
+  .links a { padding: 12px 0; }
+  .bar .wrap { gap: 12px; }
 }
-nav .wrap { display: flex; align-items: center; gap: 20px; height: 60px; }
-.brand { font-weight: 700; letter-spacing: .02em; color: var(--text); display: flex; align-items: center; gap: 10px; }
-.brand span {
-  width: 32px; height: 32px; border-radius: 8px; background: var(--accent); color: var(--accent-ink);
-  display: grid; place-items: center; font-size: 13px; font-weight: 800;
-}
-.links { margin-left: auto; display: flex; gap: 22px; font-size: 14px; }
-.links a { color: var(--muted); }
-.links a:hover { color: var(--text); text-decoration: none; }
-#theme {
-  border: 1px solid var(--line); background: var(--card); color: var(--text);
-  width: 36px; height: 36px; border-radius: 9px; cursor: pointer; font-size: 16px;
-}
-@media (max-width: 760px) { .links { display: none; } #theme { margin-left: auto; } }
 
-/* hero */
-header.hero {
-  position: relative; padding: 88px 0 72px; overflow: hidden; border-bottom: 1px solid var(--line);
-  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
-  background-size: 36px 36px;
+/* hero: the text sits on the empty corner of the model, the title block on the opposite one */
+.hero { padding: 64px 0 56px; overflow: hidden; }
+.hero .wrap { position: relative; }
+.intro { position: relative; z-index: 2; max-width: 540px; }
+h1 { font-size: clamp(44px, 6.4vw, 72px); line-height: 1; letter-spacing: -.02em; }
+.role { font-size: clamp(20px, 2.2vw, 24px); line-height: 1.3; font-weight: 500; color: var(--accent); margin-top: 12px; }
+.intro p:not(.role) { color: var(--soft); margin-top: 16px; max-width: 46ch; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 8px; border: 1px solid var(--line); color: var(--text); font-weight: 500; text-decoration: none; transition: background-color .15s var(--ease), border-color .15s var(--ease); }
+.btn:hover { border-color: var(--muted); }
+.btn.main { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.btn.main:hover { background: color-mix(in srgb, var(--accent) 88%, var(--text)); }
+.model { width: 100%; margin-top: -220px; }
+:root[data-theme="dark"] .model { filter: invert(1) hue-rotate(180deg); }
+.block { position: absolute; right: 0; bottom: 0; width: 440px; background: var(--surface); border: 2px solid var(--rule); font-size: 15px; line-height: 1.4; display: grid; grid-template-columns: 128px 1fr; }
+.block img { width: 128px; height: 100%; object-fit: cover; object-position: 24% 0; border-right: 1px solid var(--rule); }
+.block dl > div { padding: 8px 12px; border-bottom: 1px solid var(--line); }
+.block dl > div:last-child { border-bottom: 0; }
+.block dt { color: var(--muted); font-size: 15px; }
+.block dd { font-weight: 500; }
+.block .cap { grid-column: 1 / -1; border-top: 1px solid var(--rule); padding: 8px 12px; color: var(--soft); font-size: 15px; }
+@media (max-width: 1100px) {
+  .model { margin-top: 24px; }
+  .block { position: static; margin: 32px 0 0 auto; }
 }
-.hero .wrap { display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center; }
-.eyebrow { color: var(--accent-2); font-size: 13px; letter-spacing: .14em; text-transform: uppercase; }
-h1 { font-size: clamp(38px, 6.4vw, 68px); line-height: 1.05; margin: 14px 0 12px; letter-spacing: -.02em; }
-.role { font-size: clamp(18px, 2.4vw, 24px); color: var(--muted); margin: 0 0 22px; }
-.role b { color: var(--text); font-weight: 600; }
-.lede { max-width: 62ch; color: var(--muted); margin: 0 0 30px; }
-.cta { display: flex; flex-wrap: wrap; gap: 12px; }
-.btn {
-  display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; border-radius: 10px;
-  border: 1px solid var(--line); background: var(--card); color: var(--text); font-weight: 600; font-size: 15px;
+@media (max-width: 520px) {
+  .hero { padding: 40px 0; }
+  .block { width: 100%; grid-template-columns: 104px 1fr; }
+  .block img { width: 104px; }
 }
-.btn:hover { text-decoration: none; border-color: var(--accent); }
-.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
-.photo {
-  width: 230px; height: 230px; border-radius: 24px; object-fit: cover; object-position: top;
-  border: 1px solid var(--line); box-shadow: var(--shadow);
-}
-@media (max-width: 860px) { .hero .wrap { grid-template-columns: 1fr; } .photo { width: 150px; height: 150px; order: -1; } }
-.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 52px; }
-.stat { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
-.stat b { display: block; font-size: 24px; line-height: 1.2; color: var(--accent); white-space: nowrap; }
-@media (max-width: 420px) { .stat b { font-size: 19px; } }
-.stat span { color: var(--muted); font-size: 13.5px; }
-@media (max-width: 760px) { .stats { grid-template-columns: repeat(2, 1fr); } }
-
-/* sections */
-section { padding: 76px 0; border-bottom: 1px solid var(--line); }
-section.alt { background: var(--bg-2); }
-.kicker { color: var(--accent-2); font-size: 12.5px; letter-spacing: .16em; text-transform: uppercase; }
-h2 { font-size: clamp(27px, 3.6vw, 38px); margin: 8px 0 10px; letter-spacing: -.01em; line-height: 1.15; }
-.sub { color: var(--muted); max-width: 70ch; margin: 0 0 36px; }
-h3 { margin: 0 0 6px; font-size: 19px; }
 
 /* coordination */
-.coord { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 32px; align-items: start; }
-@media (max-width: 960px) { .coord { grid-template-columns: 1fr; } }
-.duties { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-@media (max-width: 620px) { .duties { grid-template-columns: 1fr; } }
-.duty { display: flex; gap: 14px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
-.duty .n { color: var(--accent); font-size: 13px; padding-top: 3px; }
-.duty h3 { font-size: 16.5px; margin: 0 0 4px; }
-.duty p { margin: 0; color: var(--muted); font-size: 14.5px; }
-.systems { margin-top: 14px; background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--accent-2); border-radius: 14px; padding: 20px; }
-.systems h3 { font-size: 17px; margin: 0 0 4px; }
-.systems p { margin: 0 0 14px; color: var(--muted); font-size: 14.5px; }
-.sys-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-@media (max-width: 620px) { .sys-grid { grid-template-columns: 1fr; } }
-.sys { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; background: var(--bg); color: var(--muted); font-size: 13.5px; }
-.sys b { display: block; color: var(--text); font-size: 15px; margin-bottom: 3px; }
-.cap-line { color: var(--muted); font-size: 12px; margin-top: 8px; }
-.flow { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-top: 34px; }
-@media (max-width: 860px) { .flow { grid-template-columns: 1fr; } }
-.step { border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 12px; padding: 14px 16px; background: var(--card); color: var(--muted); font-size: 14px; }
-.step span { color: var(--accent-2); font-size: 12px; }
-.step b { display: block; color: var(--text); font-size: 16px; margin: 2px 0 3px; }
-
-/* skills */
-.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
-.panel { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
-.panel h3 { font-size: 15px; color: var(--muted); font-weight: 600; margin-bottom: 14px; }
-.chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.chip { border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 13.5px; background: var(--bg); }
-
-/* datahub */
-.dh-head { display: grid; grid-template-columns: auto 1fr; gap: 26px; align-items: center; margin-bottom: 30px; }
-.dh-head img { width: 104px; height: 104px; border-radius: 24px; box-shadow: var(--shadow); }
-.dh-head p { color: var(--muted); margin: 6px 0 0; max-width: 72ch; }
-@media (max-width: 640px) { .dh-head { grid-template-columns: 1fr; } .dh-head img { width: 76px; height: 76px; } }
-.feats { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin-bottom: 44px; }
-.feat { border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; background: var(--card); font-size: 14.5px; color: var(--muted); }
-.feat b { display: block; color: var(--text); font-size: 15px; margin-bottom: 2px; }
-.tool { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 34px; align-items: start; padding: 34px 0; border-top: 1px solid var(--line); }
-.tool:nth-of-type(even) .tool-text { order: 2; }
-@media (max-width: 900px) { .tool { grid-template-columns: 1fr; } .tool:nth-of-type(even) .tool-text { order: 0; } }
-.tool-text .tag { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
-.tool-text h3 { font-size: 26px; margin: 4px 0 8px; }
-.tool-text p { color: var(--muted); margin: 0 0 14px; }
-.tool-text ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 15px; }
-.tool-text li { margin-bottom: 5px; }
-.tool-text li::marker { color: var(--accent); }
-.shot { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--card); cursor: zoom-in; box-shadow: var(--shadow); padding: 0; width: 100%; display: block; }
+.split { display: grid; grid-template-columns: 5fr 7fr; gap: 56px; align-items: center; }
+.shot { display: block; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); cursor: zoom-in; }
 .shot img { width: 100%; }
-.thumbs { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
-.thumbs button { width: 92px; aspect-ratio: 16 / 10; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; padding: 0; background: var(--card); cursor: pointer; opacity: .65; }
-.thumbs button img { width: 100%; height: 100%; object-fit: cover; object-position: top left; }
-.thumbs button.on, .thumbs button:hover { opacity: 1; border-color: var(--accent); }
+figcaption { color: var(--muted); font-size: 15px; margin-top: 8px; }
+.duties { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 48px; margin-top: 64px; }
+.duties p { color: var(--soft); margin-top: 4px; }
+.flow { display: grid; grid-template-columns: repeat(5, 1fr); list-style: none; padding: 0; margin: 72px 0 0; }
+.flow li { position: relative; border-top: 2px solid var(--accent); padding: 20px 24px 0 0; color: var(--soft); font-size: 15px; line-height: 1.5; }
+.flow li::before { content: ""; position: absolute; top: -7px; left: 0; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); }
+.flow b { display: block; font-weight: 600; font-size: 17px; color: var(--text); }
+@media (max-width: 900px) {
+  section { padding: 72px 0; }
+  .split { grid-template-columns: 1fr; gap: 32px; }
+  .duties { grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 48px; }
+  .flow { grid-template-columns: 1fr; margin-top: 48px; }
+  .flow li { border-top: 0; border-left: 2px solid var(--accent); padding: 0 0 24px 24px; }
+  .flow li::before { top: 8px; left: -7px; }
+}
+@media (max-width: 600px) { .duties { grid-template-columns: 1fr; } }
 
-/* add-in cards */
-.group-title { display: flex; align-items: baseline; gap: 12px; margin: 38px 0 16px; }
-.group-title:first-of-type { margin-top: 0; }
-.group-title h3 { font-size: 20px; margin: 0; }
-.group-title span { color: var(--muted); font-size: 13px; }
-.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 16px; }
-.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
-.card .media { aspect-ratio: 16 / 9; background: var(--bg); border-bottom: 1px solid var(--line); cursor: zoom-in; padding: 0; border-width: 0 0 1px; width: 100%; position: relative; }
-.card .media { display: block; flex: none; overflow: hidden; }
-.card .media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; }
-.card .media .count { position: absolute; right: 8px; bottom: 8px; background: rgba(0, 0, 0, .65); color: #fff; font-size: 12px; padding: 2px 8px; border-radius: 999px; }
-.card .body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
-.card .top { display: flex; align-items: center; gap: 12px; }
-.glyph { width: 38px; height: 38px; border-radius: 10px; flex: none; display: grid; place-items: center; background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent); font-weight: 700; font-size: 13px; }
-.card h4 { margin: 0; font-size: 17px; }
-.card p { margin: 0; color: var(--muted); font-size: 14.5px; }
-.card .chips { margin-top: auto; padding-top: 8px; }
-.card .chip { font-size: 12px; padding: 2px 9px; }
+/* rows shared by packages, add-ins and skills */
+.rows { margin-top: 24px; border-top: 1px solid var(--line); }
+.rows > div { display: grid; grid-template-columns: 260px 1fr; gap: 8px 32px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.rows dt { font-weight: 500; }
+.rows dd { color: var(--soft); }
+.sub { margin-top: 64px; }
+@media (max-width: 700px) { .rows > div { grid-template-columns: 1fr; } }
+
+/* case studies */
+.case { margin-top: 48px; }
+.case + .case { margin-top: 72px; padding-top: 48px; border-top: 1px solid var(--line); }
+.case h3 { font-size: 24px; line-height: 1.2; }
+.section-cut { margin-top: 32px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 24px; }
+.section-cut svg { display: block; width: 100%; height: auto; }
+.section-cut text { font: 500 16px Barlow, sans-serif; fill: var(--soft); }
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px 48px; margin-top: 32px; }
+.trio h4 { margin: 0 0 4px; font-size: 17px; font-weight: 600; color: var(--accent); }
+.trio p { color: var(--soft); }
+.trio p + p { margin-top: 12px; }
+@media (max-width: 900px) { .trio { grid-template-columns: 1fr; } }
+@media (max-width: 700px) { .section-cut { padding: 16px; } .section-cut text { display: none; } }
+
+/* RevTune */
+.facts { display: flex; flex-wrap: wrap; gap: 8px 40px; margin-top: 24px; color: var(--soft); }
+.facts b { color: var(--text); font-weight: 500; }
+.tools { margin-top: 40px; border-top: 1px solid var(--line); }
+.tools details { border-bottom: 1px solid var(--line); }
+.tools summary { display: grid; grid-template-columns: 260px 1fr 24px; gap: 32px; align-items: baseline; padding: 16px 0; cursor: pointer; list-style: none; }
+.tools summary::-webkit-details-marker { display: none; }
+.tools summary b { font-weight: 500; transition: color .15s var(--ease); }
+.tools summary:hover b, .tools details[open] summary b { color: var(--accent); }
+.tools summary span { color: var(--soft); }
+.tools summary i { width: 12px; height: 12px; position: relative; justify-self: end; align-self: center; }
+.tools summary i::before, .tools summary i::after { content: ""; position: absolute; background: var(--muted); }
+.tools summary i::before { left: 0; right: 0; top: 5px; height: 2px; }
+.tools summary i::after { top: 0; bottom: 0; left: 5px; width: 2px; }
+.tools details[open] summary i::after { display: none; }
+.inside { display: grid; grid-template-columns: 4fr 8fr; gap: 48px; padding: 8px 0 40px; align-items: start; }
+.inside.text { grid-template-columns: 1fr; }
+.inside.text ul { columns: 2; column-gap: 48px; }
+.inside ul { padding-left: 20px; color: var(--soft); }
+.inside li { margin-bottom: 8px; break-inside: avoid; }
+.inside li::marker { color: var(--accent); }
+.more { display: flex; gap: 8px; margin-top: 8px; }
+.more a { width: 112px; }
+@media (max-width: 900px) {
+  .tools summary { grid-template-columns: 1fr 24px; gap: 4px 16px; }
+  .tools summary span { grid-column: 1; grid-row: 2; }
+  .inside { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .inside.text ul { columns: 1; }
+}
 
 /* projects */
-.proj-block { margin-bottom: 34px; }
-.proj-block > header { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; margin-bottom: 14px; }
-.proj-block > header h3 { margin: 0; }
-.proj-block > header span { color: var(--muted); font-size: 14px; }
-.proj .media img { object-position: center; }
-.proj .loc { font-size: 12px; color: var(--accent-2); letter-spacing: .08em; text-transform: uppercase; }
+.lead-project { display: grid; grid-template-columns: 8fr 4fr; gap: 40px; align-items: end; margin-top: 40px; }
+.pair { display: grid; grid-template-columns: 7fr 5fr; gap: 40px; margin-top: 56px; align-items: start; }
+.pair .shot img { height: 400px; object-fit: cover; }
+.proj-text h3 { margin-top: 16px; }
+.lead-project h3 { margin-top: 0; font-size: 24px; }
+.proj-text .at { color: var(--muted); font-size: 15px; }
+.proj-text p:last-child { color: var(--soft); margin-top: 8px; }
+.list { margin-top: 56px; border-top: 1px solid var(--line); }
+.list > div { display: grid; grid-template-columns: 5fr 3fr 5fr; gap: 4px 32px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.list b { font-weight: 500; }
+.list span { color: var(--soft); }
+@media (max-width: 900px) {
+  .lead-project, .pair { grid-template-columns: 1fr; gap: 24px; }
+  .pair { gap: 48px; }
+  .pair .shot img { height: auto; }
+  .list > div { grid-template-columns: 1fr; }
+}
 
-/* timeline */
-.timeline { border-left: 2px solid var(--line); margin-left: 6px; padding-left: 28px; display: grid; gap: 30px; }
-.job { position: relative; }
-.job::before { content: ""; position: absolute; left: -35px; top: 7px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--bg-2); }
-.job .when { color: var(--accent-2); font-size: 13px; }
-.job h3 { margin: 2px 0 0; }
-.job .co { color: var(--muted); margin: 0 0 8px; }
-.job ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 15px; }
+/* experience */
+.jobs { margin-top: 40px; }
+.job { display: grid; grid-template-columns: 260px 1fr; gap: 8px 32px; padding: 32px 0; border-top: 1px solid var(--line); }
+.job .when { color: var(--muted); font-variant-numeric: tabular-nums; }
+.job .co { color: var(--accent); font-weight: 500; }
+.job ul { padding-left: 20px; margin-top: 12px; color: var(--soft); max-width: 72ch; }
 .job li { margin-bottom: 4px; }
-.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
-.panel ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 15px; }
-.panel li { margin-bottom: 6px; }
-.panel li b { color: var(--text); font-weight: 600; }
+@media (max-width: 700px) { .job { grid-template-columns: 1fr; } }
 
 /* contact */
-.contact { text-align: center; }
-.contact .sub { margin-inline: auto; }
-.contact .cta { justify-content: center; }
-footer { padding: 26px 0; color: var(--muted); font-size: 13px; text-align: center; }
+.contact .wrap { display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: end; }
+.contact a.mail { font-size: clamp(20px, 3vw, 24px); font-weight: 500; overflow-wrap: anywhere; }
+@media (max-width: 900px) { .contact .wrap { grid-template-columns: 1fr; } }
+footer { border-top: 1px solid var(--line); padding: 24px 0; color: var(--muted); font-size: 15px; }
 
-/* lightbox */
-#lb { position: fixed; inset: 0; z-index: 50; background: rgba(4, 8, 14, .93); display: none; align-items: center; justify-content: center; padding: 56px 16px 64px; }
-#lb.open { display: flex; }
-#lb img { max-width: 100%; max-height: 100%; border-radius: 10px; box-shadow: 0 20px 80px rgba(0, 0, 0, .7); }
-#lb button { position: absolute; background: rgba(255, 255, 255, .1); border: 0; color: #fff; width: 44px; height: 44px; border-radius: 50%; font-size: 22px; cursor: pointer; }
-#lb button:hover { background: rgba(255, 255, 255, .22); }
-#lb .x { top: 12px; right: 14px; }
-#lb .prev { left: 12px; top: 50%; transform: translateY(-50%); }
-#lb .next { right: 12px; top: 50%; transform: translateY(-50%); }
-#lb .cap { position: absolute; bottom: 20px; left: 0; right: 0; text-align: center; color: #c9d4e2; font-size: 14px; }
+/* image viewer */
+dialog { border: 0; padding: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; background: #0e1211; color: #e9efed; }
+dialog[open] { display: grid; grid-template-rows: 64px 1fr 64px; }
+dialog header, dialog footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 0 20px; border: 0; color: #b0bcb8; }
+dialog .ctl { color: #e9efed; border-color: rgba(233, 239, 237, .28); }
+dialog .stage { min-height: 0; display: grid; place-items: center; padding: 0 20px; }
+dialog .stage img { max-width: 100%; max-height: calc(100dvh - 128px); border-radius: 4px; }
+dialog .nav { display: flex; gap: 8px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 </style>
 </head>
-<body>
+<body id="top">
 
-<nav>
+<div class="bar">
   <div class="wrap">
-    <a class="brand" href="#top"><span>MN</span>Mohamed Nasr</a>
-    <div class="links">
+    <a class="brand" href="#top">Mohamed Nasr</a>
+    <nav class="links" id="links" aria-label="Sections">
       <a href="#coordination">Coordination</a>
-      <a href="#skills">Skills</a>
-      <a href="#datahub">DataHub</a>
-      <a href="#addins">Add-ins</a>
+      <a href="#cases">Case studies</a>
+      <a href="#revtune">RevTune</a>
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
-    </div>
-    <button id="theme" aria-label="Switch between dark and light theme" title="Switch theme">◐</button>
+    </nav>
+    <button class="ctl" id="theme" type="button">Dark</button>
+    <button class="ctl" id="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
   </div>
-</nav>
+</div>
 
-<header class="hero" id="top">
+<main>
+<header class="hero">
   <div class="wrap">
-    <div>
-      <div class="eyebrow mono">Cairo, Egypt</div>
+    <div class="intro">
       <h1>Mohamed Nasr</h1>
-      <p class="role"><b>BIM Coordinator</b> · <b>Revit API Developer</b></p>
-      <p class="lede">
-        BIM Coordinator with 4+ years in construction BIM. I coordinate architecture, structure and MEP
-        models, lead clash detection, administer the project CDEs (ACC and Aconex) and keep models
-        compliant with the BEP, on projects across Egypt and Saudi Arabia. I also write the Revit
-        add-ins my teams use, 20+ so far, to take repetitive modeling, documentation and QA work off
-        their hands.
-      </p>
+      <p class="role">BIM Coordinator and Revit API developer</p>
+      <p>I coordinate architecture, structure and MEP models on projects in Egypt and Saudi Arabia, and I write the Revit tools my team uses to do it.</p>
       <div class="cta">
-        <a class="btn primary" href="#coordination">How I coordinate</a>
-        <a class="btn" href="#datahub">Add-ins</a>
-        <a class="btn" href="Mohamed-Nasr-CV.pdf" download>Download CV</a>
+        <a class="btn main" href="Mohamed-Nasr-CV.pdf" download>Download CV</a>
         <a class="btn" href="https://www.linkedin.com/in/mohamednasr14/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn" href="mailto:Mohmednasr142@gmail.com">Email me</a>
       </div>
     </div>
-    <img class="photo" id="photo" alt="Mohamed Nasr" hidden>
-  </div>
-  <div class="wrap">
-    <div class="stats">
-      <div class="stat"><b>4+</b><span>years in BIM, on 11 projects in Egypt and KSA</span></div>
-      <div class="stat"><b>ARC · STR · MEP</b><span>disciplines coordinated and clash-checked</span></div>
-      <div class="stat"><b>ACC + Aconex</b><span>common data environments administered</span></div>
-      <div class="stat"><b>20+</b><span>Revit add-ins built to support the team</span></div>
+    <img class="model" src="images/projects/mbs-model.png" width="1800" height="918" alt="Structural BIM model of the MBS Stadium car park: slabs, columns, cores and foundations">
+    <div class="block">
+      <img src="images/profile/photo.jpg" width="400" height="400" alt="Mohamed Nasr">
+      <dl>
+        <div><dt>Based in</dt><dd>Cairo, Egypt</dd></div>
+        <div><dt>Experience</dt><dd>4+ years, 11 projects in Egypt and KSA</dd></div>
+        <div><dt>Disciplines</dt><dd>Architecture, structure, MEP</dd></div>
+        <div><dt>Platforms</dt><dd>ACC and Aconex</dd></div>
+        <div><dt>Revit add-ins</dt><dd>20+</dd></div>
+      </dl>
+      <div class="cap">Model shown: MBS Stadium car park, structure</div>
     </div>
   </div>
 </header>
 
-<section id="coordination" class="alt">
+<section id="coordination" class="band">
   <div class="wrap">
-    <div class="kicker mono">01 · BIM coordination</div>
-    <h2>What I do as a BIM Coordinator</h2>
-    <p class="sub">My day job at SIAC Construction: keeping the architecture, structure and MEP models working as one, and making sure what gets issued is clash-free, compliant and on the right platform.</p>
+    <div class="split">
+      <div>
+        <h2>One model from three disciplines</h2>
+        <p class="lead">At SIAC Construction I keep the architecture, structure and MEP models working together, and make sure what gets issued is clash-checked, compliant and on the right platform.</p>
+      </div>
+      <figure>
+        <a class="shot" href="images/projects/mbs-navisworks.jpg" data-title="Coordination model in Navisworks, MBS Stadium"><img src="images/projects/mbs-navisworks.jpg" width="1036" height="630" alt="Federated coordination model in Navisworks"></a>
+        <figcaption>Coordination model in Navisworks, MBS Stadium</figcaption>
+      </figure>
+    </div>
 
-    <div class="coord">
-      <div class="coord-main">
-        <div class="duties">
-          <div class="duty"><div class="n mono">01</div><div><h3>Multidisciplinary coordination</h3><p>Coordinate architecture, structure and MEP models, including steel, post-tension and hollow-core packages, and lead clash detection in ACC Model Coordination, Navisworks and Revit so conflicts are resolved before construction.</p></div></div>
-          <div class="duty"><div class="n mono">02</div><div><h3>ACC and CDE administration</h3><p>Run coordination on Autodesk Construction Cloud: Design Collaboration to share and consume model packages between teams, Model Coordination for clash checks, and Docs for files. Also administer Aconex, with version control across all stakeholders.</p></div></div>
-          <div class="duty"><div class="n mono">03</div><div><h3>Standards and compliance</h3><p>Check every model and shop drawing against the project BIM Execution Plan, RASCI matrix and naming conventions before it is issued.</p></div></div>
-          <div class="duty"><div class="n mono">04</div><div><h3>As-built and LOD 500 handover</h3><p>On AMAALA I reviewed and coordinated the as-built and LOD 500 model handover: finding model issues and correcting families until the models were accepted.</p></div></div>
-          <div class="duty"><div class="n mono">05</div><div><h3>Hub setup and templates</h3><p>Autodesk Forma hub admin: project templates, members, licenses, roles and responsibilities. I also set up BIM workflows, Revit templates and family libraries.</p></div></div>
-          <div class="duty"><div class="n mono">06</div><div><h3>Team support and meetings</h3><p>Technical BIM support for design teams, site engineers and project managers, and presenting issues, workflow updates and clash resolutions in coordination meetings.</p></div></div>
+    <div class="duties">
+      <div><h3>Multidisciplinary coordination</h3><p>Lead clash detection in ACC Model Coordination, Navisworks and Revit so conflicts are resolved before construction.</p></div>
+      <div><h3>ACC and CDE administration</h3><p>Design Collaboration to exchange model packages, Model Coordination for clash checks and Docs for files. Also Aconex, with version control across stakeholders.</p></div>
+      <div><h3>Standards and compliance</h3><p>Check models and shop drawings against the BIM Execution Plan, RASCI matrix and naming conventions before they are issued.</p></div>
+      <div><h3>As-built and LOD 500 handover</h3><p>On AMAALA I reviewed and coordinated the handover, finding model issues and correcting families until the models were accepted.</p></div>
+      <div><h3>Hub setup and templates</h3><p>Autodesk Forma hub admin: project templates, members, licenses and roles. Revit templates and family libraries too.</p></div>
+      <div><h3>Team support and meetings</h3><p>Technical BIM support for designers, site engineers and project managers, and clash resolution in coordination meetings.</p></div>
+    </div>
+
+    <ol class="flow">
+      <li><b>Share</b>Packages shared and linked through ACC Design Collaboration</li>
+      <li><b>Check</b>Model QA against the BEP and naming rules</li>
+      <li><b>Clash</b>ACC Model Coordination and Navisworks</li>
+      <li><b>Resolve</b>Issues presented and closed in coordination meetings</li>
+      <li><b>Issue</b>Shop drawings and as-built models handed over</li>
+    </ol>
+
+    <h3 class="sub">Packages I have coordinated</h3>
+    <dl class="rows">
+      <div><dt>MEP services</dt><dd>Ducts, pipes, cable trays and equipment against structure: slab and wall openings, sleeves, beam penetrations and clearances</dd></div>
+      <div><dt>Steel structures</dt><dd>Linked steel models against concrete: anchor bolts, embedded plates and connection interfaces</dd></div>
+      <div><dt>Post-tensioned slabs</dt><dd>Tendon layouts against openings, sleeves, MEP penetrations and reinforcement</dd></div>
+      <div><dt>Hollow-core slabs</dt><dd>Precast panel layouts against supporting beams and walls, openings and topping</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="cases">
+  <div class="wrap">
+    <h2>Coordination problems I solved with code</h2>
+
+    <article class="case">
+      <h3>Getting post-tension tendons into the clash model</h3>
+      <div class="section-cut">
+        <svg viewBox="0 0 900 236" role="img" aria-label="Section through a slab on columns: the tendon runs high over the supports and low at mid-span">
+          <g fill="none" stroke="var(--text)" stroke-width="2">
+            <path d="M34 62H866V142H34Z" fill="var(--band)"/>
+            <path d="M50 142V230M82 142V230M314 142V230M346 142V230M564 142V230M596 142V230M818 142V230M850 142V230"/>
+          </g>
+          <path d="M34 102C115 102 115 128 196 128S249 76 330 76S374 128 455 128S499 76 580 76S623 128 704 128S785 102 866 102" fill="none" stroke="var(--accent)" stroke-width="5"/>
+          <path d="M330 70V40M455 134V174M740 62V40" stroke="var(--muted)"/>
+          <text x="330" y="28" text-anchor="middle">High over the supports</text>
+          <text x="455" y="194" text-anchor="middle">Low at mid-span</text>
+          <text x="740" y="28" text-anchor="middle">Slab faces read from the model</text>
+        </svg>
+      </div>
+      <div class="trio">
+        <div><h4>Problem</h4><p>The contractor delivered the tendon design as CAD only: flat polylines with no heights. Nothing could be clash-checked against openings and MEP.</p></div>
+        <div><h4>What I built</h4><p>A Revit add-in that reads the polylines, finds the slab and beam concrete along each one, and models the tendon as a 3D solid with an assumed profile for coordination. A second command adjusts tendon heights.</p></div>
+        <div><h4>Result</h4><p>1,325 tendons modelled in one project model, ready for clash checks in Revit and Navisworks. It also exposed a tendon drawn where the model has a ramp opening instead of a slab.</p><p>Simplifying the geometry took a 507-tendon test from 34 MB to 8.6 MB.</p></div>
+      </div>
+    </article>
+
+    <article class="case">
+      <h3>Keeping wall openings in step with a linked model</h3>
+      <div class="trio">
+        <div><h4>Problem</h4><p>Openings arrive in a linked model, but the walls they pass through are in ours. Cutting them by hand is slow, and every new revision of the link means checking them all again.</p></div>
+        <div><h4>What I built</h4><p>An add-in that finds where linked round openings cross our walls and places a void family there, sized from the opening's own parameter. Each void remembers which linked opening it came from.</p></div>
+        <div><h4>Result</h4><p>Running it again updates the existing voids without duplicates, and reports any whose source has gone. An opening on the joint of two stacked walls gets one void that cuts both.</p></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="revtune" class="band">
+  <div class="wrap">
+    <h2>RevTune, our in-house Revit toolset</h2>
+    <p class="lead">I designed, wrote and packaged RevTune for SIAC Construction. It puts model data, coordination, quality checks and documents on one ribbon tab, and is currently in beta.</p>
+    <div class="facts">
+      <span><b>12 tools</b> plus Tab Colors</span>
+      <span><b>Revit 2022 to 2025</b> from one installer</span>
+      <span><b>C# and WPF</b> with a shared interface</span>
+      <span><b>Profiles</b> to share settings</span>
+    </div>
+
+    <div class="tools">
+      <details name="tool" open>
+        <summary><b>Clash Manager</b><span>Find, track and report clashes without leaving Revit</span><i></i></summary>
+        <div class="inside">
+          <ul>
+            <li>Tests this model against its links, or against itself: hard, clearance and duplicates</li>
+            <li>Suggests a fix for each clash, worked out from the geometry</li>
+            <li>Keeps number, status and note from one run to the next, and marks cleared clashes as resolved</li>
+            <li>Opens clashes in a 3D view and exports an Excel report with pictures</li>
+          </ul>
+          <a class="shot" href="images/revtune/clash-manager.png" data-title="Clash Manager, results list with sample data"><img src="images/revtune/clash-manager.png" width="957" height="514" alt="Clash Manager results grouped by status, each with a suggested fix"></a>
         </div>
-        <div class="systems">
-          <h3>Packages coordinated on my projects</h3>
-          <p>Beyond cast-in-place concrete, the projects I worked on needed coordination between the main model, MEP services and specialist structural packages, each with its own team, drawings and tolerances.</p>
-          <div class="sys-grid">
-            <div class="sys"><b>MEP services</b>Ducts, pipes, cable trays and equipment coordinated with structure: slab and wall openings, sleeves, beam penetrations and clearances.</div>
-            <div class="sys"><b>Steel structures</b>Linked steel models coordinated with concrete: anchor bolts, embedded plates and connection interfaces.</div>
-            <div class="sys"><b>Post-tensioned slabs</b>Tendon layouts coordinated against openings, sleeves, MEP penetrations and reinforcement.</div>
-            <div class="sys"><b>Hollow-core slabs</b>Precast panel layouts coordinated with supporting beams and walls, openings and topping.</div>
+      </details>
+      <details name="tool">
+        <summary><b>Model Quality</b><span>A health score for the model, with the elements behind every number</span><i></i></summary>
+        <div class="inside text"><ul>
+          <li>Checks warnings, families, views, links, worksets, rooms, MEP connections and naming</li>
+          <li>Limits and naming rules are editable and saved with the model</li>
+          <li>Keeps a history of runs and compares linked models</li>
+          <li>Quick fixes, plus Excel and PDF reports</li>
+        </ul></div>
+      </details>
+      <details name="tool">
+        <summary><b>Workset Manager</b><span>Every element on the right workset</span><i></i></summary>
+        <div class="inside">
+          <ul>
+            <li>Assigns worksets by rules on category, type, level or any parameter</li>
+            <li>Finds elements on the wrong workset and fixes the ticked ones</li>
+            <li>Compares worksets with a standard list and creates the missing ones</li>
+            <li>Sets workset visibility across views and templates in one grid</li>
+          </ul>
+          <div>
+            <a class="shot" href="images/revtune/workset-manager-2.png" data-title="Workset Manager, model check with sample data"><img loading="lazy" src="images/revtune/workset-manager-2.png" width="1240" height="800" alt="Workset Manager listing elements on the wrong workset"></a>
+            <div class="more"><a class="shot" href="images/revtune/workset-manager-1.png" data-title="Workset Manager, assign by rules"><img loading="lazy" src="images/revtune/workset-manager-1.png" width="1240" height="800" alt="Workset Manager rules"></a></div>
           </div>
         </div>
-      </div>
-      <aside class="coord-side">
-        <button class="shot" id="coord-shot" aria-label="Enlarge coordination model image"><img src="images/projects/mbs-stadium-3.jpg" alt="Coordination model in Navisworks"></button>
-        <div class="cap-line mono">Coordination model in Navisworks · MBS Stadium</div>
-        <div class="panel" style="margin-top:16px">
-          <h3>Tools I built for coordination</h3>
+      </details>
+      <details name="tool">
+        <summary><b>Link Manager</b><span>All Revit and CAD links in one table</span><i></i></summary>
+        <div class="inside text"><ul>
+          <li>Reload, unload, pin and select many links at once</li>
+          <li>Puts each link on its own workset, named from a pattern</li>
+          <li>Links a whole folder in one run, local or from Autodesk Docs</li>
+          <li>Copies elements from a link to the same place in the host model</li>
+          <li>With Find in Link: paste element IDs to select and zoom to them inside linked models</li>
+        </ul></div>
+      </details>
+      <details name="tool">
+        <summary><b>Smart Filter</b><span>Find elements by rules, then act on them</span><i></i></summary>
+        <div class="inside text"><ul>
+          <li>Nested AND / OR rules on parameters, level and location</li>
+          <li>Select, isolate, colour by value or edit values in bulk</li>
+          <li>Saves the result as a selection or a Revit view filter</li>
+          <li>Exports the list to Excel</li>
+        </ul></div>
+      </details>
+      <details name="tool">
+        <summary><b>FamilyReviser</b><span>Bring families up to standard in bulk</span><i></i></summary>
+        <div class="inside">
           <ul>
-            <li><b>QAQC Dashboard</b>: scores model health before every issue</li>
-            <li><b>Link Workset Creator</b>: one workset per linked model</li>
-            <li><b>SheetLink</b>: bulk parameter fixes through Excel</li>
-            <li><b>PT Tendons</b>: brings CAD-only tendons into the clash model</li>
+            <li>Batch rename families and types with a live preview</li>
+            <li>Export to a library folder and load back</li>
+            <li>Health check for file size, warnings and invalid families</li>
           </ul>
+          <div>
+            <a class="shot" href="images/revtune/familyreviser-1.png" data-title="FamilyReviser, batch rename with sample data"><img loading="lazy" src="images/revtune/familyreviser-1.png" width="1260" height="800" alt="FamilyReviser batch rename with new names previewed"></a>
+            <div class="more"><a class="shot" href="images/revtune/familyreviser-2.png" data-title="FamilyReviser, health check"><img loading="lazy" src="images/revtune/familyreviser-2.png" width="1260" height="800" alt="FamilyReviser health check"></a></div>
+          </div>
         </div>
-      </aside>
+      </details>
+      <details name="tool">
+        <summary><b>SheetLink</b><span>Edit model data in Excel and bring it back</span><i></i></summary>
+        <div class="inside">
+          <ul>
+            <li>Exports categories, chosen types or schedules</li>
+            <li>Shows every change before it reaches the model</li>
+            <li>Protects read-only values, and reports what was refused</li>
+          </ul>
+          <a class="shot" href="images/revtune/sheetlink.png" data-title="SheetLink, choosing export columns with sample data"><img loading="lazy" src="images/revtune/sheetlink.png" width="1180" height="760" alt="SheetLink with categories, parameters and export columns"></a>
+        </div>
+      </details>
+      <details name="tool">
+        <summary><b>ParaManager</b><span>Project, family and shared parameters in one place</span><i></i></summary>
+        <div class="inside">
+          <ul>
+            <li>Edits project parameters in a grid, with Excel export and import</li>
+            <li>Adds, renames or deletes parameters across many families in one run</li>
+            <li>Copies parameters between families</li>
+            <li>Full editor for shared parameter files</li>
+          </ul>
+          <a class="shot" href="images/addins/paramanager-1.png" data-title="ParaManager, project parameters (earlier version)"><img loading="lazy" src="images/addins/paramanager-1.png" width="1320" height="820" alt="ParaManager grid of project parameters with pending changes"></a>
+        </div>
+      </details>
+      <details name="tool">
+        <summary><b>Parameter Mapper</b><span>Fill parameters from where an element is and what it is</span><i></i></summary>
+        <div class="inside text"><ul>
+          <li>Reads levels, nearest grids, scope boxes, names, sheets and Excel</li>
+          <li>Mappings are kept in a profile saved with the model, so every run gives the same result</li>
+          <li>Reports failed elements with the reason, and selects them in Revit</li>
+        </ul></div>
+      </details>
+      <details name="tool">
+        <summary><b>View / Sheet Manager</b><span>Clean up, rename and create views and sheets</span><i></i></summary>
+        <div class="inside">
+          <ul>
+            <li>Finds views not on a sheet or without a template, and protects the ones that must stay</li>
+            <li>Bulk rename with patterns and a preview</li>
+            <li>Creates sheets from a pasted list and places the views</li>
+            <li>Shows where each view template is used</li>
+          </ul>
+          <div>
+            <a class="shot" href="images/revtune/view-sheet-manager-1.png" data-title="View / Sheet Manager, views list with sample data"><img loading="lazy" src="images/revtune/view-sheet-manager-1.png" width="1240" height="800" alt="View and sheet manager list with protected views"></a>
+            <div class="more">
+              <a class="shot" href="images/revtune/view-sheet-manager-2.png" data-title="View / Sheet Manager, bulk rename"><img loading="lazy" src="images/revtune/view-sheet-manager-2.png" width="1240" height="800" alt="Bulk rename tab"></a>
+              <a class="shot" href="images/revtune/view-sheet-manager-3.png" data-title="View / Sheet Manager, view templates"><img loading="lazy" src="images/revtune/view-sheet-manager-3.png" width="1240" height="800" alt="View templates tab"></a>
+            </div>
+          </div>
+        </div>
+      </details>
+      <details name="tool">
+        <summary><b>Export Hub</b><span>PDF, DWG, DWF, images, NWC and IFC in one run</span><i></i></summary>
+        <div class="inside text"><ul>
+          <li>File names built from sheet and project fields, previewed for every item</li>
+          <li>Saved sets for the next issue</li>
+          <li>One file per sheet or one combined PDF</li>
+          <li>Status shown for each exported item</li>
+        </ul></div>
+      </details>
+      <details name="tool">
+        <summary><b>Tab Colors</b><span>A colour for each open model's view tabs</span><i></i></summary>
+        <div class="inside">
+          <ul>
+            <li>Shows at a glance which model a view belongs to</li>
+            <li>Remembers the colour of each model</li>
+          </ul>
+          <a class="shot" href="images/revtune/tab-colors.png" data-title="Tab Colors settings"><img loading="lazy" src="images/revtune/tab-colors.png" width="640" height="357" alt="Tab Colors settings with a palette per model"></a>
+        </div>
+      </details>
     </div>
 
-    <div class="flow">
-      <div class="step"><span class="mono">1</span><b>Share</b>Model packages shared and linked through ACC Design Collaboration</div>
-      <div class="step"><span class="mono">2</span><b>Check</b>Model QA against BEP and naming rules</div>
-      <div class="step"><span class="mono">3</span><b>Clash</b>Clash detection in ACC Model Coordination and Navisworks</div>
-      <div class="step"><span class="mono">4</span><b>Resolve</b>Issues presented and closed in coordination meetings</div>
-      <div class="step"><span class="mono">5</span><b>Issue</b>Shop drawings and as-built models handed over</div>
-    </div>
-  </div>
-</section>
-
-<section id="skills">
-  <div class="wrap">
-    <div class="kicker mono">02 · Skills</div>
-    <h2>Coordination, engineering and code on the same desk</h2>
-    <p class="sub">I coordinate live projects every day, so the tools I write come from real problems in coordination, shop drawings and model quality.</p>
-    <div class="skills">
-      <div class="panel">
-        <h3>BIM management</h3>
-        <div class="chips">
-          <span class="chip">Model coordination</span><span class="chip">Clash detection</span><span class="chip">BIM Execution Plan</span>
-          <span class="chip">RASCI</span><span class="chip">Naming conventions</span><span class="chip">Version control</span>
-          <span class="chip">MEP coordination</span><span class="chip">Steel coordination</span><span class="chip">Post-tension coordination</span><span class="chip">Hollow-core slabs</span>
-        </div>
-      </div>
-      <div class="panel">
-        <h3>BIM software</h3>
-        <div class="chips">
-          <span class="chip">Revit</span><span class="chip">Navisworks Manage</span><span class="chip">AutoCAD</span>
-          <span class="chip">AutoCAD Structural Detailing</span><span class="chip">Dynamo</span><span class="chip">SketchUp</span>
-        </div>
-      </div>
-      <div class="panel">
-        <h3>Collaboration / CDE</h3>
-        <div class="chips">
-          <span class="chip">Autodesk Construction Cloud</span><span class="chip">ACC Model Coordination</span><span class="chip">ACC Design Collaboration</span>
-          <span class="chip">ACC Docs</span><span class="chip">Aconex</span><span class="chip">Autodesk Forma hub admin</span>
-        </div>
-      </div>
-      <div class="panel">
-        <h3>Development</h3>
-        <div class="chips">
-          <span class="chip">Revit API</span><span class="chip">C#</span><span class="chip">WPF / XAML</span>
-          <span class="chip">.NET</span><span class="chip">MVVM</span><span class="chip">Excel import / export</span>
-          <span class="chip">Extensible Storage</span><span class="chip">Licensing and installers</span><span class="chip">Dynamo</span>
-        </div>
-      </div>
-      <div class="panel">
-        <h3>Technical delivery</h3>
-        <div class="chips">
-          <span class="chip">LOD 400 modeling</span><span class="chip">LOD 500 as-built</span><span class="chip">Shop drawings</span>
-          <span class="chip">Bar bending schedules</span><span class="chip">Quantity take-offs</span><span class="chip">Parametric families</span>
-          <span class="chip">Project templates</span><span class="chip">RFIs</span><span class="chip">IFC</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="datahub">
-  <div class="wrap">
-    <div class="kicker mono">03 · Featured product</div>
-    <div class="dh-head">
-      <img src="images/addins/datahub-logo.png" alt="DataHub logo">
-      <div>
-        <h2>DataHub for Autodesk Revit</h2>
-        <p>A suite of data-management tools for Revit 2025 that share one interface, one theme and one licensing system. Designed, written and packaged by me, from the WPF control library to the installer.</p>
-      </div>
-    </div>
-    <div class="feats">
-      <div class="feat"><b>One UI shell</b>Custom WPF window, controls and icons shared by every tool.</div>
-      <div class="feat"><b>Dark and light themes</b>Switchable at runtime, remembered per user.</div>
-      <div class="feat"><b>Per-machine licensing</b>Machine ID, RSA-signed license keys and an activation window.</div>
-      <div class="feat"><b>Installer</b>WiX setup package that deploys the add-in to Revit.</div>
-    </div>
-    <div id="dh-tools"></div>
-  </div>
-</section>
-
-<section id="addins" class="alt">
-  <div class="wrap">
-    <div class="kicker mono">04 · Revit add-ins</div>
-    <h2>Tools built for the project floor</h2>
-    <p class="sub">A selection of the add-ins I wrote for structural detailing, steel coordination and model management. All of them are C# on the Revit 2025 API.</p>
-    <div id="addin-groups"></div>
+    <h3 class="sub">Structural and steel add-ins</h3>
+    <dl class="rows">
+      <div><dt>Columns Dimensions</dt><dd>Dimensions columns to the nearest grids and places each chain on the side with free space</dd></div>
+      <div><dt>Annotate Stairs</dt><dd>Annotates a stair section in one run: treads, risers, waist, landings, levels and tags</dd></div>
+      <div><dt>Spot Coordinates</dt><dd>Places coordinates on the corners of columns, slabs and foundations without overlapping other annotations</dd></div>
+      <div><dt>Linked bolts and plates</dt><dd>Places markers on bolts and plates inside a linked steel model, fills their data and adds setting-out coordinates</dd></div>
+    </dl>
   </div>
 </section>
 
 <section id="projects">
   <div class="wrap">
-    <div class="kicker mono">05 · Projects</div>
-    <h2>Project experience</h2>
-    <p class="sub">Structural BIM modeling, shop drawings and coordination on residential, commercial, entertainment and bridge projects.</p>
-    <div id="project-blocks"></div>
+    <h2>Projects</h2>
+    <div class="lead-project">
+      <a class="shot" href="images/projects/exit-15-1.jpg" data-title="EXIT-15"><img loading="lazy" src="images/projects/exit-15-1.jpg" width="1800" height="1123" alt="Render of the EXIT-15 development at dusk"></a>
+      <div class="proj-text">
+        <h3>EXIT-15</h3>
+        <p class="at">KSA, with CCC</p>
+        <p>Ski Slope Building, Car Park Building, Park Bridge and Ramp Bridge: Revit shop drawings, including the bridge landscape packages</p>
+      </div>
+    </div>
+    <div class="pair">
+      <div class="proj-text">
+        <a class="shot" href="images/projects/amaala-1.jpg" data-title="AMAALA, BIM model and completed project"><img loading="lazy" src="images/projects/amaala-1.jpg" width="1230" height="1042" alt="AMAALA school: the BIM model above the completed project"></a>
+        <h3>AMAALA Staff Village, School Zones 3 and 5</h3>
+        <p class="at">KSA, with SIAC</p>
+        <p>As-built and LOD 500 model handover: review, coordination and family corrections</p>
+      </div>
+      <div class="proj-text">
+        <a class="shot" href="images/projects/mbs-stadium-1.jpg" data-title="MBS Stadium"><img loading="lazy" src="images/projects/mbs-stadium-1.jpg" width="640" height="640" alt="Render of MBS Stadium on the cliff edge at Qiddiya"></a>
+        <h3>MBS Stadium</h3>
+        <p class="at">Qiddiya, KSA, with SIAC</p>
+        <p>LOD 400 structural modeling and shop drawings</p>
+      </div>
+    </div>
+    <div class="list">
+      <div><b>ZED East, Multi-Family Cluster C5</b><span>Egypt, SIAC</span><span>Structural BIM modeling and shop drawings</span></div>
+      <div><b>Up-Views</b><span>6 October, Egypt, SIAC</span><span>Structural BIM modeling and shop drawings</span></div>
+      <div><b>Al-Ula Headquarters Office and Business Park</b><span>KSA, CCC</span><span>Structural model and construction documentation</span></div>
+      <div><b>Lagoon Park Podium Building, iCity</b><span>Egypt, CCC</span><span>Structural model and shop drawings</span></div>
+      <div><b>Four Seasons Cairo, Madinaty</b><span>Egypt, CCC</span><span>Structural model and shop drawings</span></div>
+      <div><b>Sindalah Island, NEOM</b><span>KSA, Standards</span><span>Structural shop drawings in AutoCAD Structural Detailing</span></div>
+      <div><b>Al-Fustat Garden</b><span>Egypt, Standards</span><span>Structural shop drawings</span></div>
+      <div><b>Samhan Car Park</b><span>KSA, Standards</span><span>Structural shop drawings</span></div>
+    </div>
   </div>
 </section>
 
-<section id="experience" class="alt">
+<section id="experience" class="band">
   <div class="wrap">
-    <div class="kicker mono">06 · Experience</div>
-    <h2 style="margin-bottom:32px">Where I have worked</h2>
-    <div class="timeline">
+    <h2>Experience</h2>
+    <div class="jobs">
       <div class="job">
-        <div class="when mono">Sep 2025 – Present</div>
-        <h3>BIM Specialist</h3>
-        <p class="co">SIAC Construction · Cairo, Egypt</p>
-        <ul>
-          <li>Coordinate architecture, structure and MEP models and lead clash detection in Navisworks and Revit.</li>
-          <li>Administer the common data environments: Aconex and all ACC modules (Docs, Design Collaboration, Model Coordination).</li>
-          <li>Autodesk Forma hub admin: project templates, members, licenses and roles.</li>
-          <li>Check models and shop drawings against the BEP, RASCI matrices and naming conventions.</li>
-          <li>Developed 20+ custom Revit add-ins in C#, WPF and the Revit API to automate repetitive work.</li>
-          <li>Set up BIM workflows, project templates, parametric families and component libraries.</li>
-        </ul>
+        <div class="when">Sep 2025 to present</div>
+        <div><h3>BIM Specialist</h3><p class="co">SIAC Construction, Cairo</p>
+          <ul>
+            <li>Coordinate architecture, structure and MEP models and lead clash detection in Navisworks and Revit.</li>
+            <li>Administer Aconex and all ACC modules, and the Autodesk Forma hub.</li>
+            <li>Check models and shop drawings against the BEP, RASCI matrices and naming conventions.</li>
+            <li>Developed 20+ Revit add-ins in C#, WPF and the Revit API.</li>
+            <li>Set up BIM workflows, project templates, parametric families and component libraries.</li>
+          </ul></div>
       </div>
       <div class="job">
-        <div class="when mono">Feb 2025 – Aug 2025</div>
-        <h3>Structural BIM Engineer</h3>
-        <p class="co">SIAC Construction · Egypt</p>
-        <ul>
-          <li>Modeled structural elements to LOD 400 and produced shop drawings, bar bending schedules and quantity take-offs from the model.</li>
-          <li>AMAALA: reviewed and coordinated the as-built and LOD 500 model handover, found model issues and corrected families.</li>
-          <li>Updated models from IFC drawings and RFIs and coordinated with other disciplines.</li>
-        </ul>
+        <div class="when">Feb 2025 to Aug 2025</div>
+        <div><h3>Structural BIM Engineer</h3><p class="co">SIAC Construction, Egypt</p>
+          <ul>
+            <li>Modeled structure to LOD 400 and produced shop drawings, bar bending schedules and quantity take-offs.</li>
+            <li>Reviewed and coordinated the AMAALA as-built and LOD 500 handover.</li>
+            <li>Updated models from IFC drawings and RFIs.</li>
+          </ul></div>
       </div>
       <div class="job">
-        <div class="when mono">Jun 2023 – Feb 2025</div>
-        <h3>Structural BIM Engineer</h3>
-        <p class="co">Consolidated Contractors Company (CCC) · Egypt</p>
-        <ul>
-          <li>Integrated architectural, structural and MEP design inputs into the BIM model.</li>
-          <li>Prepared Revit shop drawings for all structural elements and for landscape packages (Park Bridge and Ramp Bridge).</li>
-          <li>Produced 2D and 3D construction documentation and developed parametric families.</li>
-        </ul>
+        <div class="when">Jun 2023 to Feb 2025</div>
+        <div><h3>Structural BIM Engineer</h3><p class="co">Consolidated Contractors Company (CCC), Egypt</p>
+          <ul>
+            <li>Integrated architectural, structural and MEP design inputs into the BIM model.</li>
+            <li>Prepared Revit shop drawings for structure and for the Park Bridge and Ramp Bridge landscape packages.</li>
+            <li>Produced 2D and 3D construction documentation and parametric families.</li>
+          </ul></div>
       </div>
       <div class="job">
-        <div class="when mono">Oct 2022 – May 2023</div>
-        <h3>Shop Drawing and Structural Design Engineer</h3>
-        <p class="co">Standards, Builders' Solutions · Egypt</p>
-        <ul>
-          <li>Prepared shop drawings for all structural elements in AutoCAD Structural Detailing.</li>
-          <li>Reviewed architectural and structural drawings and issued RFIs to resolve conflicts.</li>
-        </ul>
+        <div class="when">Oct 2022 to May 2023</div>
+        <div><h3>Shop Drawing and Structural Design Engineer</h3><p class="co">Standards, Builders' Solutions, Egypt</p>
+          <ul>
+            <li>Prepared structural shop drawings in AutoCAD Structural Detailing.</li>
+            <li>Reviewed drawings and issued RFIs to resolve conflicts.</li>
+          </ul></div>
       </div>
     </div>
 
-    <div class="two" style="margin-top:48px">
-      <div class="panel">
-        <h3>Education</h3>
-        <ul>
-          <li><b>B.S. Civil Engineering, Structural Division</b><br>Faculty of Engineering, Ain Shams University · 2017 – 2022<br>Graduation project (Structure): Excellent</li>
-          <li><b>Students Union, Vice President</b> · Nov 2021 – Oct 2022</li>
-        </ul>
-      </div>
-      <div class="panel">
-        <h3>Training and courses</h3>
-        <ul>
-          <li><b>Revit API with C#</b> · 2024</li>
-          <li><b>Revit Families Creation</b> · 2023</li>
-          <li><b>Autodesk Navisworks Manage</b> · 2023</li>
-          <li><b>CSI Diploma</b>, Benchmark Training Center · 2021</li>
-          <li><b>Summer training</b>, The Arab Contractors · 2019</li>
-        </ul>
-      </div>
-    </div>
+    <h3 class="sub">Skills and education</h3>
+    <dl class="rows">
+      <div><dt>BIM management</dt><dd>Model coordination, clash detection, BIM Execution Plan, RASCI, naming conventions, version control</dd></div>
+      <div><dt>Software</dt><dd>Revit, Navisworks Manage, AutoCAD, AutoCAD Structural Detailing, Dynamo, SketchUp</dd></div>
+      <div><dt>Platforms</dt><dd>ACC Docs, Model Coordination and Design Collaboration, Aconex, Autodesk Forma hub admin</dd></div>
+      <div><dt>Development</dt><dd>Revit API, C#, .NET, WPF, MVVM, Extensible Storage, Excel import and export, licensing and installers</dd></div>
+      <div><dt>Technical delivery</dt><dd>LOD 400 modeling, LOD 500 as-built, shop drawings, bar bending schedules, quantity take-offs, parametric families, IFC</dd></div>
+      <div><dt>Education</dt><dd>B.S. Civil Engineering, Structural Division, Ain Shams University, 2017 to 2022. Graduation project: Excellent. Vice President of the Students Union, 2021 to 2022</dd></div>
+      <div><dt>Courses</dt><dd>Revit API with C# (2024), Revit Families Creation (2023), Navisworks Manage (2023), CSI Diploma, Benchmark Training Center (2021), summer training at The Arab Contractors (2019)</dd></div>
+      <div><dt>Languages</dt><dd>Arabic (native), English (very good)</dd></div>
+    </dl>
   </div>
 </section>
 
 <section id="contact" class="contact">
   <div class="wrap">
-    <div class="kicker mono">07 · Contact</div>
-    <h2>Let's talk</h2>
-    <p class="sub">Open to BIM coordination roles and Revit automation work. Arabic (native) and English (very good).</p>
+    <div>
+      <h2>Open to BIM coordination roles and Revit automation work</h2>
+      <p class="lead"><a class="mail" href="mailto:Mohmednasr142@gmail.com">Mohmednasr142@gmail.com</a></p>
+    </div>
     <div class="cta">
-      <a class="btn primary" href="mailto:Mohmednasr142@gmail.com">Mohmednasr142@gmail.com</a>
-      <a class="btn" href="https://www.linkedin.com/in/mohamednasr14/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn" href="tel:+201552909991">+20 155 290 9991</a>
-      <a class="btn" href="Mohamed-Nasr-CV.pdf" download>Download CV</a>
+      <a class="btn" href="https://www.linkedin.com/in/mohamednasr14/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn main" href="Mohamed-Nasr-CV.pdf" download>Download CV</a>
     </div>
   </div>
 </section>
+</main>
 
-<footer><div class="wrap">© <span id="yr"></span> Mohamed Nasr · Cairo, Egypt</div></footer>
+<footer><div class="wrap">© <span id="yr">2026</span> Mohamed Nasr. Software screenshots show sample data.</div></footer>
 
-<div id="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
-  <button class="x" aria-label="Close">×</button>
-  <button class="prev" aria-label="Previous image">‹</button>
-  <img alt="">
-  <button class="next" aria-label="Next image">›</button>
-  <div class="cap"></div>
-</div>
+<dialog id="view" aria-label="Image viewer">
+  <header><span id="cap"></span><button class="ctl" type="button" id="close">Close</button></header>
+  <div class="stage"><img alt=""></div>
+  <footer><span id="pos"></span><span class="nav"><button class="ctl" type="button" id="prev">Previous</button><button class="ctl" type="button" id="next">Next</button></span></footer>
+</dialog>
 
 <script>
-/* ------------------------------------------------------------------
-   CONTENT. To add screenshots, drop files into the images folders:
-     images/addins/<slug>-1.png, <slug>-2.png ...   (png or jpg)
-     images/projects/<slug>-1.jpg ...
-     images/profile/photo.jpg
-   They are picked up automatically; no code changes needed.
-------------------------------------------------------------------- */
-const DATAHUB = [
-  { slug: 'sheetlink', name: 'SheetLink', color: '#16a34a', tag: 'Excel round trip',
-    text: 'Export model data to Excel, edit it there, and import the changes back into Revit.',
-    points: [
-      'Works on model categories, annotation categories, chosen element types and schedules',
-      'Scope: whole model, active view or current selection',
-      'Import preview lists every change so the user ticks what to apply',
-      'Read-only columns (counts, formulas, room values) are protected from import'
-    ] },
-  { slug: 'familyreviser', name: 'FamilyReviser', color: '#7c3aed', tag: 'Family management',
-    text: 'Rename families and types, keep a family library, check family health and assign worksets.',
-    points: [
-      'Batch rename with find / replace, prefix, suffix and case rules, with a live preview',
-      'Export families to a library folder and load them back with overwrite options',
-      'Health check reports file size, warnings and invalid families',
-      'Workset assignment by family / type or by saved rules'
-    ] },
-  { slug: 'paramanager', name: 'ParaManager', color: '#0ea5e9', tag: 'Parameters',
-    text: 'Create and edit project parameters, batch-edit family parameters, transfer parameters between families and edit shared parameter files.',
-    points: [
-      'Edit project parameters in a grid (group, instance / type, categories), with Excel export and import',
-      'Add, delete and rename parameters across many families in one run',
-      'Copy parameters from a source family to target families',
-      'Full editor for shared parameter files: groups, parameters and renaming'
-    ] }
-];
+const $ = id => document.getElementById(id);
+$('yr').textContent = new Date().getFullYear();
 
-const ADDINS = [
-  { group: 'Structural detailing', note: 'Shop drawing automation', items: [
-    { slug: 'columns-dimensions', name: 'Columns Dimensions', g: 'CD',
-      text: 'Dimensions selected columns to the nearest parallel grids in a plan view. Offsets and tiers are placed automatically on the side with free space, avoiding other dimensions, columns, walls and tags.',
-      tech: ['Dimensions', 'Solid face references', 'Collision checks'] },
-    { slug: 'annotate-stairs', name: 'Annotate Stairs', g: 'AS',
-      text: 'Annotates a stair section in one run: tread and riser dimension chains, waist and landing thickness, riser numbering, spot elevations on landings and wall and stair tags.',
-      tech: ['Stairs API', 'Section views', 'Tags and spots'] },
-    { slug: 'pt-tendons', name: 'PT Tendons', g: 'PT',
-      text: 'Builds post-tension tendons as 3D solids from the contractor\'s DWG polylines, following the slab and beam concrete, so tendons can be clash-checked in Revit and Navisworks. A companion Apply Offsets command updates tendon heights.',
-      tech: ['DirectShape', 'Swept geometry', 'CAD import', 'Extensible Storage'] },
-    { slug: 'spot-coordinates', name: 'Spot Coordinates', g: 'SC',
-      text: 'Places spot coordinates on every corner of selected columns, slabs and foundations in structural plans, arranging leaders so the text does not overlap other annotations.',
-      tech: ['Spot coordinates', 'Geometry analysis', 'Overlap avoidance'] }
-  ] },
-  { group: 'Steel coordination', note: 'Working with linked steel models', items: [
-    { slug: 'linked-bolts-plates', name: 'Markers on Linked Bolts and Plates', g: 'BP',
-      text: 'Places marker families in the host model on bolts and plates picked inside a linked steel model, so anchors and embeds can be documented without remodeling.',
-      tech: ['Linked elements', 'Family placement', 'Transforms'] },
-    { slug: 'fill-markers', name: 'Fill Markers from Linked Bolts', g: 'FM',
-      text: 'Matches existing markers to the bolts in the linked model by position and fills their parameters from the bolt data.',
-      tech: ['Linked data', 'Parameter writing'] },
-    { slug: 'bolt-spot-coordinates', name: 'Spot Coordinates on Bolts', g: 'BS',
-      text: 'Adds a spot coordinate to every bolt marker in the active view for setting-out drawings.',
-      tech: ['Spot coordinates', 'References'] }
-  ] },
-  { group: 'Model management', note: 'QA, data and deliverables', items: [
-    { slug: 'qaqc', name: 'QAQC · Model Health Dashboard', g: 'QA',
-      text: 'One dashboard that scores model health: warnings, purgeable items, imported CAD, in-place families, unplaced and unenclosed rooms, views without templates, worksets, pinned grids, levels and links, and naming convention checks.',
-      tech: ['WPF dashboard', 'Collectors', 'Pass / review / fail rules'] },
-    { slug: 'sheet-exporter', name: 'Sheet Exporter', g: 'SE',
-      text: 'Batch exports sheets to PDF and DWG with search, custom file names built from sheet number, name and revision, and separate PDF and CAD settings.',
-      tech: ['PDF export', 'DWG export', 'WPF'] },
-    { slug: 'parameter-mapper', name: 'Parameter Mapper', g: 'PM',
-      text: 'Copies values from one parameter to another across many elements using a chosen mapping, then reports the result and lists any elements that failed.',
-      tech: ['Parameters', 'Mapping', 'Reporting'] },
-    { slug: 'views-data', name: 'Views Data', g: 'VD',
-      text: 'Lists every view with its view template and the sheet it is placed on, to find unplaced views and views without templates quickly.',
-      tech: ['Views', 'Sheets', 'WPF grid'] }
-  ] },
-  { group: 'Utilities', note: 'Small tools, used every day', items: [
-    { slug: 'link-workset-creator', name: 'Link Workset Creator', g: 'LW',
-      text: 'Creates a workset for each Revit link in a workshared model and assigns both the link types and instances to it.',
-      tech: ['Worksets', 'Revit links'] },
-    { slug: 'copy-from-link', name: 'Copy From Link', g: 'CL',
-      text: 'Copies elements selected inside a linked model straight into the host model, in place.',
-      tech: ['Linked selection', 'Element copy'] }
-  ] }
-];
-
-const PROJECTS = [
-  { co: 'SIAC Construction', role: 'BIM Engineer and Shop Drawing Engineer · 2025 – Present', items: [
-    { slug: 'mbs-stadium', name: 'MBS Stadium', loc: 'Qiddiya, KSA', text: 'LOD 400 structural modeling and shop drawings.' },
-    { slug: 'amaala', name: 'AMAALA Staff Village, School Zones 3 and 5', loc: 'KSA', text: 'As-built and LOD 500 model handover: review, coordination and family corrections.' },
-    { slug: 'zed-east', name: 'ZED East, Multi-Family Cluster C5', loc: 'Egypt', text: 'Structural BIM modeling and shop drawings.' },
-    { slug: 'up-views', name: 'Up-Views', loc: '6 October, Egypt', text: 'Structural BIM modeling and shop drawings.' }
-  ] },
-  { co: 'Consolidated Contractors Company (CCC)', role: 'Structural BIM Engineer · 2023 – 2025', items: [
-    { slug: 'exit-15', name: 'EXIT-15', loc: 'KSA', text: 'Ski Slope Building, Car Park Building, Park Bridge and Ramp Bridge: Revit shop drawings, including the bridge landscape packages.' },
-    { slug: 'al-ula-hq', name: 'Al-Ula Headquarters Office and Business Park', loc: 'KSA', text: 'Structural model and construction documentation.' },
-    { slug: 'lagoon-park', name: 'Lagoon Park Podium Building, iCity', loc: 'Egypt', text: 'Structural model and shop drawings.' },
-    { slug: 'four-seasons', name: 'Four Seasons Cairo, Madinaty', loc: 'Egypt', text: 'Structural model and shop drawings.' }
-  ] },
-  { co: 'Standards, Builders\' Solutions', role: 'Shop Drawing and Structural Design Engineer · 2022 – 2023', items: [
-    { slug: 'sindalah', name: 'Sindalah Island, NEOM', loc: 'KSA', text: 'Structural shop drawings in AutoCAD Structural Detailing.' },
-    { slug: 'al-fustat', name: 'Al-Fustat Garden', loc: 'Egypt', text: 'Structural shop drawings.' },
-    { slug: 'samhan', name: 'Samhan Car Park', loc: 'KSA', text: 'Structural shop drawings.' }
-  ] }
-];
-
-/* ---------- image discovery: slug-1, slug-2 ... until one is missing ---------- */
-function probe(src) {
-  return new Promise(res => { const i = new Image(); i.onload = () => res(src); i.onerror = () => res(null); i.src = src; });
-}
-async function findImages(dir, slug, max = 8) {
-  const found = [];
-  for (let n = 1; n <= max; n++) {
-    let hit = null;
-    for (const ext of ['png', 'jpg', 'jpeg', 'webp']) { hit = await probe(`${dir}/${slug}-${n}.${ext}`); if (hit) break; }
-    if (!hit) break;
-    found.push(hit);
-  }
-  return found;
-}
-const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
-
-/* ---------- lightbox ---------- */
-const lb = document.getElementById('lb'), lbImg = lb.querySelector('img'), lbCap = lb.querySelector('.cap');
-let lbSet = [], lbAt = 0, lbTitle = '';
-function lbShow() { lbImg.src = lbSet[lbAt]; lbCap.textContent = lbTitle + (lbSet.length > 1 ? `  ·  ${lbAt + 1} / ${lbSet.length}` : ''); }
-function openLb(set, at, title) {
-  lbSet = set; lbAt = at; lbTitle = title; lbShow(); lb.classList.add('open');
-  lb.querySelector('.prev').hidden = lb.querySelector('.next').hidden = set.length < 2;
-}
-function step(d) { lbAt = (lbAt + d + lbSet.length) % lbSet.length; lbShow(); }
-lb.querySelector('.x').onclick = () => lb.classList.remove('open');
-lb.querySelector('.prev').onclick = () => step(-1);
-lb.querySelector('.next').onclick = () => step(1);
-lb.onclick = e => { if (e.target === lb) lb.classList.remove('open'); };
-document.addEventListener('keydown', e => {
-  if (!lb.classList.contains('open')) return;
-  if (e.key === 'Escape') lb.classList.remove('open');
-  if (e.key === 'ArrowLeft') step(-1);
-  if (e.key === 'ArrowRight') step(1);
-});
-
-/* ---------- DataHub tools ---------- */
-const dhRoot = document.getElementById('dh-tools');
-DATAHUB.forEach(t => {
-  const row = el('div', 'tool');
-  row.append(el('div', 'tool-text',
-    `<div class="tag mono" style="color:${t.color}">${t.tag}</div><h3>${t.name}</h3><p>${t.text}</p><ul>${t.points.map(p => `<li>${p}</li>`).join('')}</ul>`));
-  const gal = el('div', 'gallery');
-  row.append(gal); dhRoot.append(row);
-  findImages('images/addins', t.slug).then(imgs => {
-    if (!imgs.length) { gal.remove(); row.style.gridTemplateColumns = '1fr'; return; }
-    let at = 0;
-    const shot = el('button', 'shot'); shot.setAttribute('aria-label', `Enlarge ${t.name} screenshot`);
-    const big = el('img'); big.src = imgs[0]; big.alt = `${t.name} screenshot`; shot.append(big);
-    shot.onclick = () => openLb(imgs, at, t.name);
-    gal.append(shot);
-    if (imgs.length > 1) {
-      const th = el('div', 'thumbs');
-      imgs.forEach((src, i) => {
-        const b = el('button', i ? '' : 'on'); b.setAttribute('aria-label', `Show ${t.name} screenshot ${i + 1}`);
-        const im = el('img'); im.src = src; im.alt = ''; b.append(im);
-        b.onclick = () => { at = i; big.src = src; th.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); };
-        th.append(b);
-      });
-      gal.append(th);
-    }
-  });
-});
-
-/* ---------- cards (add-ins and projects) ---------- */
-function attachMedia(card, dir, slug, title) {
-  findImages(dir, slug).then(imgs => {
-    if (!imgs.length) return;
-    const m = el('button', 'media'); m.setAttribute('aria-label', `Enlarge ${title} image`);
-    const im = el('img'); im.src = imgs[0]; im.alt = title; im.loading = 'lazy'; m.append(im);
-    if (imgs.length > 1) m.append(el('span', 'count', `${imgs.length} images`));
-    m.onclick = () => openLb(imgs, 0, title);
-    card.prepend(m);
-  });
-}
-const agRoot = document.getElementById('addin-groups');
-ADDINS.forEach(g => {
-  agRoot.append(el('div', 'group-title', `<h3>${g.group}</h3><span>${g.note}</span>`));
-  const grid = el('div', 'cards');
-  g.items.forEach(a => {
-    const c = el('article', 'card');
-    c.append(el('div', 'body',
-      `<div class="top"><div class="glyph mono">${a.g}</div><h4>${a.name}</h4></div><p>${a.text}</p><div class="chips">${a.tech.map(x => `<span class="chip">${x}</span>`).join('')}</div>`));
-    attachMedia(c, 'images/addins', a.slug, a.name);
-    grid.append(c);
-  });
-  agRoot.append(grid);
-});
-const prRoot = document.getElementById('project-blocks');
-PROJECTS.forEach(b => {
-  const blk = el('div', 'proj-block');
-  blk.append(el('header', '', `<h3>${b.co}</h3><span>${b.role}</span>`));
-  const grid = el('div', 'cards');
-  b.items.forEach(p => {
-    const c = el('article', 'card proj');
-    c.append(el('div', 'body', `<div class="loc mono">${p.loc}</div><h4>${p.name}</h4><p>${p.text}</p>`));
-    attachMedia(c, 'images/projects', p.slug, p.name);
-    grid.append(c);
-  });
-  blk.append(grid); prRoot.append(blk);
-});
-
-/* ---------- profile photo, theme, year ---------- */
-(async () => {
-  for (const ext of ['jpg', 'jpeg', 'png', 'webp']) {
-    const hit = await probe(`images/profile/photo.${ext}`);
-    if (hit) { const p = document.getElementById('photo'); p.src = hit; p.hidden = false; break; }
-  }
-})();
+/* theme and menu */
 const root = document.documentElement;
-try { const saved = localStorage.getItem('theme'); if (saved) root.dataset.theme = saved; } catch (e) {}
-document.getElementById('theme').onclick = () => {
-  const next = root.dataset.theme === 'light' ? 'dark' : 'light';
-  root.dataset.theme = next;
-  try { localStorage.setItem('theme', next); } catch (e) {}
+const label = () => { $('theme').textContent = root.dataset.theme === 'dark' ? 'Light' : 'Dark'; $('theme').setAttribute('aria-label', `Switch to ${$('theme').textContent.toLowerCase()} theme`); };
+label();
+$('theme').onclick = () => {
+  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark'; label();
+  try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
 };
-document.getElementById('coord-shot').onclick = () => openLb(['images/projects/mbs-stadium-3.jpg'], 0, 'Coordination model in Navisworks · MBS Stadium');
-document.getElementById('yr').textContent = new Date().getFullYear();
+const setMenu = open => { $('links').classList.toggle('open', open); $('menu').setAttribute('aria-expanded', open); };
+$('menu').onclick = () => setMenu(!$('links').classList.contains('open'));
+$('links').onclick = () => setMenu(false);
+
+/* image viewer: images of the same tool form one set */
+const view = $('view'), big = view.querySelector('img');
+let set = [], at = 0;
+const show = i => {
+  at = (i + set.length) % set.length;
+  big.src = set[at].href; big.alt = set[at].querySelector('img').alt;
+  $('cap').textContent = set[at].dataset.title;
+  $('pos').textContent = set.length > 1 ? `${at + 1} of ${set.length}` : '';
+  view.querySelector('.nav').hidden = set.length < 2;
+};
+document.querySelectorAll('a.shot').forEach(a => a.addEventListener('click', e => {
+  e.preventDefault();
+  set = [...(a.closest('.inside') || a.parentNode).querySelectorAll('a.shot')];
+  show(set.indexOf(a)); view.showModal();
+}));
+$('close').onclick = () => view.close();
+$('prev').onclick = () => show(at - 1);
+$('next').onclick = () => show(at + 1);
+view.onclick = e => { if (e.target.classList.contains('stage')) view.close(); };
+view.onkeydown = e => { if (e.key === 'ArrowLeft') show(at - 1); if (e.key === 'ArrowRight') show(at + 1); };
 </script>
 </body>
 </html>
